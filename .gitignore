@@ -1,7 +1,5 @@
-@"
 .venv/
 data/
 *.pt
 __pycache__/
 .ipynb_checkpoints/
-"@ | Set-Content .gitignore -Encoding utf8
